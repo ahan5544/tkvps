@@ -6,21 +6,36 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "153.76.190.31",
-      "server_port": 2083,
-      "uuid": "d6eb8a46-e6a4-4891-b22e-dfaa609c6afd",
+      "server": "91.199.147.41",
+      "server_port": 443,
+      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
       "tls": {
         "enabled": true,
-        "server_name": "speedtestmark.com",
+        "server_name": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV",
         "insecure": false,
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "chrome"
         }
       },
       "transport": {
         "type": "ws",
-        "path": "/vless-ws"
+        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome",
+        "headers": {
+          "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇿 捷克 (Czech) 02 - xiaohe",
+      "server": "185.193.90.31",
+      "server_port": 443,
+      "password": "deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn.line.sdcsduhsdhfgsdf.ru",
+        "insecure": false
       }
     },
     {
@@ -28,14 +43,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe",
+        "🇨🇿 捷克 (Czech) 02 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇨🇿 捷克 (Czech) 01 - xiaohe",
+        "🇨🇿 捷克 (Czech) 02 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
