@@ -5,20 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
-  server: 201.4.100.9
-  port: 443
-  udp: true
-  type: vless
-  uuid: cc84e386-b814-4cc8-bef1-a0732da9a6b3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA
-    short-id: 29ec2393169cc890
-  servername: betmenvpn.store
-  client-fingerprint: firefox
-- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  server: 196.196.149.13
+  server: 196.199.122.3
   port: 25661
   udp: true
   type: vless
@@ -29,8 +16,8 @@ proxies:
     public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
     short-id: 515609a16c7e755d
   servername: drive-spain.peregrine-sub.net
-  client-fingerprint: random
-- name: 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
+  client-fingerprint: ''
+- name: 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
   server: 45.145.56.45
   port: 443
   udp: true
@@ -43,36 +30,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  server: 5.175.236.54
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.SE.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
-- name: 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
-  server: 31.56.113.17
-  port: 443
-  udp: true
-  type: vless
-  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
-  tls: true
-  servername: aiyawoqushangtoule.dpdns.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /pyip=ProxyIP.LV.CMLiussss.net
-    headers:
-      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -80,9 +37,6 @@ proxy-groups:
   - AUTO
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -90,8 +44,5 @@ proxy-groups:
   proxies:
   - 🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe
   - 🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe
-  - 🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe
 rules:
 - MATCH,PROXIES
